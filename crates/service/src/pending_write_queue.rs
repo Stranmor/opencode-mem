@@ -170,7 +170,6 @@ pub fn spawn_pending_flush(
         tracing::info!(pending_count, "Flushing pending writes after DB recovery");
 
         while let Some(item) = pending_writes.pop_front() {
-
             match item {
                 PendingWrite::SaveMemory {
                     id,
